@@ -1,0 +1,14 @@
+[theme]
+# Giao diện sáng, tối giản, dễ đọc cho war-room.
+# (Theme là cấu hình sẵn của Streamlit, không ảnh hưởng logic tính KPI.)
+base = "light"
+primaryColor = "#0f766e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7fb"
+textColor = "#0f172a"
+font = "sans serif"
+
+[server]
+# Với demo nội bộ: giảm warning khi chạy qua reverse proxy.
+enableCORS = false
+enableXsrfProtection = true

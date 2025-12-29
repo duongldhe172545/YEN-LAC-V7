@@ -1,0 +1,11 @@
+meta:
+  registry: param_alias
+  version: v5.0.2
+  build_date: '2025-12-27'
+  notes: Alias tên tham số (Excel/nhân sự) -> param_code chuẩn.
+aliases:
+  TOTAL_HOUSES: TOTAL_HOUSES_IN_SCOPE
+  HOUSES_IN_SCOPE: TOTAL_HOUSES_IN_SCOPE
+  SLA_LEAD_TO_QUALIFY_H: SLA_LEAD_TO_QUALIFY_HOURS
+  SLA_JOB_START_TO_HANDOVER_H: SLA_JOB_START_TO_HANDOVER_HOURS
+  AOV_VND: AVG_ORDER_VALUE_VND

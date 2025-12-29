@@ -1,0 +1,15 @@
+{
+  "baseline_store": "demo_out/store",
+  "run_default": {
+    "run_id": "RUN_20251229_020757_8b7de3c7"
+  },
+  "run_override": {
+    "run_id": "RUN_20251229_020758_2e11ca79",
+    "params_override": {
+      "DATA_COVERAGE_TARGET": 0.6,
+      "MATERIAL_STOCKOUT_RATE": 0.35,
+      "DSO_DAYS": 25.0
+    }
+  },
+  "note_vi": "Các folder scenario_runs của 2 run đã được xoá khỏi bundle; KPI table là snapshot đã chốt."
+}

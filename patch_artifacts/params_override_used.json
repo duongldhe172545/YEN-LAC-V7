@@ -1,0 +1,7 @@
+{
+  "run_override": {
+    "DATA_COVERAGE_TARGET": 0.6,
+    "MATERIAL_STOCKOUT_RATE": 0.35,
+    "DSO_DAYS": 25.0
+  }
+}

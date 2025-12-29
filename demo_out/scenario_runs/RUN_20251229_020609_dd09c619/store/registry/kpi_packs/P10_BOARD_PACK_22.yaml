@@ -1,0 +1,40 @@
+meta:
+  pack_id: P10_BOARD_PACK_22
+  pack_name_vi: "P10 Board Pack (22 KPI lõi)"
+  pack_name_en: "P10 Board Pack (22 core KPIs)"
+  status: READY_DEMO
+  intent_vi: "Đủ để HĐQT đọc 1 phút: Data spine → Lead → Ops → Cash → Risk/Consent."
+  intent_en: "1-minute board read: Data spine → Lead → Ops → Cash → Risk/Consent."
+  notes: "Demo only. Không dùng như số liệu thật."
+metrics:
+  # Data spine (House_ID)
+  - verified_house_id_count
+  - shadow_house_id_coverage
+  - stuck_rate_critical
+
+  # Consent/PII risk (Gov/Safety)
+  - pending_consent_aging_hours
+  - consent_rate
+  - unconsented_pii_risk
+
+  # Lead & conversion
+  - lead_created_count
+  - lead_valid_rate
+  - cr_qualified_to_survey_rate
+  - sla_lead_to_survey_hours
+  - sla_survey_to_quote_hours
+
+  # Ops quality
+  - first_time_right_rate
+  - rework_rate
+  - ops_sla_ontime_rate
+  - evidence_pass_rate
+  - survey_pack_completion_rate
+  - vdcd_pack_completion_rate
+
+  # Cash & incentive
+  - cash_in_today_vnd
+  - avg_order_value_vnd
+  - fin_dso_days
+  - prepaid_rate
+  - vam_payout_latency_hours

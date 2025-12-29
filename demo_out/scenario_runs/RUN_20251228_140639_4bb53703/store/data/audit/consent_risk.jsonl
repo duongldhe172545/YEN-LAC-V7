@@ -1,0 +1,3 @@
+{"metric_code": "unconsented_pii_risk", "house_id": "YLX01_H0023", "risk_type": "PENDING_CONSENT_TOO_LONG", "pending_hours": 1954.8, "note_vi": "DEMO: Nhà đã QUALIFIED nhưng chưa CLAIMED quá ngưỡng, coi là vùng rủi ro consent/PII."}
+{"metric_code": "unconsented_pii_risk", "house_id": "YLX01_H0080", "risk_type": "PENDING_CONSENT_TOO_LONG", "pending_hours": 1450.02, "note_vi": "DEMO: Nhà đã QUALIFIED nhưng chưa CLAIMED quá ngưỡng, coi là vùng rủi ro consent/PII."}
+{"metric_code": "unconsented_pii_risk", "house_id": "YLX01_H0039", "risk_type": "PENDING_CONSENT_TOO_LONG", "pending_hours": 1176.0, "note_vi": "DEMO: Nhà đã QUALIFIED nhưng chưa CLAIMED quá ngưỡng, coi là vùng rủi ro consent/PII."}

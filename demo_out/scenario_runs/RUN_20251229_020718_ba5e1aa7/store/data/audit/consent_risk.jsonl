@@ -1,0 +1,1 @@
+{"metric_code": "unconsented_pii_risk", "house_id": "YLX01_H0056", "risk_type": "PENDING_CONSENT_TOO_LONG", "pending_hours": 922.41, "note_vi": "DEMO: Nhà đã QUALIFIED nhưng chưa CLAIMED quá ngưỡng, coi là vùng rủi ro consent/PII."}

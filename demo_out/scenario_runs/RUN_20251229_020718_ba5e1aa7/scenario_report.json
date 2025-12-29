@@ -1,0 +1,48 @@
+{
+  "run_id": "RUN_20251229_020718_ba5e1aa7",
+  "run_label": "TEST",
+  "created_at_utc": "2025-12-29T02:07:18.281879+00:00",
+  "is_demo": true,
+  "house_count_generated": 80,
+  "gen_meta": {
+    "target_golden_total": 8,
+    "golden_generated": 0,
+    "pilot_days": 90,
+    "coverage": 0.3,
+    "p_lead_given_covered": 0.615,
+    "p_qual_given_lead": 0.7125,
+    "p_claim_given_qual": 0.835,
+    "p_fin_given_claim": 0.7975,
+    "deposit_rate": 0.5125,
+    "price_per_m2_vnd": 2800000.0,
+    "events_generated": 161
+  },
+  "constraint_stats": {
+    "events_in": 161,
+    "events_ok": 149,
+    "events_quarantined": 12,
+    "duplicate_quarantined": 7,
+    "ordering_quarantined": 5
+  },
+  "param_warnings": [],
+  "consent_meta": {
+    "max_pending_consent_hours": 48.0,
+    "risk_count": 1,
+    "kill_switch_threshold": 10.0
+  },
+  "pending_consent_over_threshold_count": 1,
+  "kill_switch": {
+    "metric_code": "unconsented_pii_risk",
+    "threshold": 10.0,
+    "value": 1,
+    "is_tripped": false
+  },
+  "store_root": "/home/oai/share/p10_1_2_build/D2Com_Pilot_YenLac_P10_1_1_UI_VI/demo_out/scenario_runs/RUN_20251229_020718_ba5e1aa7/store",
+  "store_files_sha256": {
+    "event_log": "2c9ee49ac76d7ff8d1202ecfb0412e0d5cbe0c68b1d1917bd0ff0e5d3a11c1f1",
+    "event_log_hashchain": "63bed521051fc3a419a16c7174a969033932d1683202cc1d9fb0f2bd00e8cd7a",
+    "finance_ledger": "d6788a17054a530bc2f5eaa0c22346d88b3689454f5619ab85151d2a764f52d3",
+    "quarantine_events": "95e8804954387a8bc14d6cb70c1edf278410b3b68445630e22a91bff47ef4b24",
+    "consent_risk_log": "b5ee3eb2c846df87ba8b4cd3b8f7721b48a2e22a604a478ae1a0df41b253fa99"
+  }
+}
